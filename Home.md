@@ -26,5 +26,5 @@ settings activity with just a few lines of code.
 * Divider Tiles  
   *  `DeviderTile` - Provides a visual separation between tiles
 
-Check out this example which uses all different types of tiles in one settings activity.
+Check out [this example](https://github.com/Idan503/MySettingsScreen/wiki/All-Tiles-Usage-Example) which applies all different types of tiles into a single settings activity.
 
