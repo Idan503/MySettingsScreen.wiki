@@ -157,22 +157,31 @@ By creating a settings page that starts when the user presses a button.
       .withTimeFormat(TimeFormat.CLOCK_12H)
       .withIconId(com.idankorenisraeli.mysettingsscreen.R.drawable.ic_baseline_access_time_24);
 
-    MultiChoiceTileData multiTileData = new MultiChoiceTileData("Multi Choice Tile", "Select multiple options from a dialog")
-      .withOptionsList(options)
-      .withDefaultValue(checkedOptions)
-      .withIconId(com.idankorenisraeli.mysettingsscreen.R.drawable.ic_baseline_rule_24)
-      .withOnChangedListener(new OnMultiSelectListener() {
-        @Override
-        public void onMultiSelect(ArrayList < String > options, ArrayList < Boolean > checked) {
-          StringBuilder optionsSelected = new StringBuilder();
-          for (int i = 0; i < options.size(); i++) {
-            if (checked.get(i))
-              optionsSelected.append(options.get(i)).append(", ");
+
+  MultiChoiceTileData multiTileData = new MultiChoiceTileData("Multi Choice Tile", "Select multiple options from a dialog")
+    .withOptionsList(options)
+    .withDefaultValue(checkedOptions)
+    .withIconId(com.idankorenisraeli.mysettingsscreen.R.drawable.ic_baseline_rule_24)
+    .withOnChangedListener(new OnMultiSelectListener() {
+      @Override
+      public void onMultiSelect(ArrayList < String > options, ArrayList < Boolean > checked) {
+        StringBuilder optionsSelected = new StringBuilder();
+        boolean selectedSomething = false;
+        for (int i = 0; i < options.size(); i++) {
+          if (checked.get(i)) {
+            optionsSelected.append(options.get(i)).append(", ");
+            selectedSomething = true;
           }
+        }
+        if (selectedSomething) {
           String data = optionsSelected.substring(0, optionsSelected.length() - 2);
           showToast("Multi-Choice selected: " + data);
+        } else {
+          showToast("Multi-Choice selected: None");
         }
-      });
+
+      }
+    });
 
     //endregion
 
