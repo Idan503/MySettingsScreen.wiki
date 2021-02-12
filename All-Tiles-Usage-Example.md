@@ -120,7 +120,8 @@ public class MyApp extends Application {
         }
       });
 
-    RadioTileData radioLabeledDialogTileData = new RadioTileData("Radio Labeled Dialog", "Select an option from a dialog")
+    RadioTileData radioLabeledDialogTileData =
+          new RadioTileData("Radio Labeled Dialog", "Select an option from a dialog")
       .withRadioType(RadioType.DIALOG_LABELED)
       .withOptionsList(options)
       .withDefaultValue(options.get(2))
@@ -166,7 +167,8 @@ public class MyApp extends Application {
       .withIconId(com.idankorenisraeli.mysettingsscreen.R.drawable.ic_baseline_access_time_24);
 
 
-  MultiChoiceTileData multiTileData = new MultiChoiceTileData("Multi Choice Tile", "Select multiple options from a dialog")
+  MultiChoiceTileData multiTileData = 
+        new MultiChoiceTileData("Multi Choice Tile", "Select multiple options from a dialog")
     .withOptionsList(options)
     .withDefaultValue(checkedOptions)
     .withIconId(com.idankorenisraeli.mysettingsscreen.R.drawable.ic_baseline_rule_24)
@@ -231,7 +233,7 @@ In any context of your app, start the settings screen:
       @Override
       public void onClick(View v) {
         MySettingsScreen.getInstance()
-          .initSettingsScreen(MainActivity.this, "My Settings Screen");
+          .initSettingsScreen(MainActivity.this, "My Settings Screen"); // Context and Label
       }
     });
 ```
