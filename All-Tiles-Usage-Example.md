@@ -2,7 +2,15 @@ The following example demonstrates the usage of all types of tiles that are curr
 By creating a settings page that starts when the user presses a button.
 
 
+In your Application class:
 ```
+
+public class MyApp extends Application {
+
+  @Override
+  public void onCreate() {
+    ...
+
     // ------- Data Stractures Init --------
 
     // ArrayList for multi-options examples
@@ -203,13 +211,27 @@ By creating a settings page that starts when the user presses a button.
     dataTiles.add(editTextTileData);
     dataTiles.add(timePickerData);
 
+    // ------- Setting the future screen to contain the tiles --------
+
+    MySettingsScreen.getInstance().setTilesData(dataTiles);
+
+  }
+}
+
+```
+
+
+In any context of your app, start the settings screen:
+
+```
+
     // ------- Starting Settings Activity On Button Press --------
 
     main_BTN_settings.setOnClickListener(new View.OnClickListener() {
       @Override
       public void onClick(View v) {
         MySettingsScreen.getInstance()
-          .initSettingsScreen(MainActivity.this, tiles, "My Settings Screen");
+          .initSettingsScreen(MainActivity.this, "My Settings Screen");
       }
     });
 ```
