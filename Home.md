@@ -14,6 +14,7 @@ settings activity with just a few lines of code.
 * Stateless Tiles  
   *  `TitleTile` - A basic title with a title, subtitle, and an icon
   *  `ButtonTile` - Responsive tile by an optional callback
+  *  `InnerPageTile` - Group of tiles inside another page of settings
 
 * Stateful Tiles
   *  `ToggleTile` - Checkbox or Switch settings components
