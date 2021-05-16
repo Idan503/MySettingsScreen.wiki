@@ -1,4 +1,5 @@
-// This class should be set as application:name attribute in your app's manifest 
+This class should be set as `application:name` attribute in your app's **manifest**
+```
 public class MyApp extends Application {
 
     @Override
