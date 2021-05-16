@@ -1,7 +1,6 @@
 ## MySettingsScreen
 
-The settings activity that you can create with _MySetttingsScreen_ library  
-consists of different *Settings Tiles*, which are divided into 3 groups.  
+The settings activity you can create with _MySetttingsScreen_ library consists of different *Settings Tiles*, divided into 3 groups.  
 ### Tiles Groups  
 * _Stateless Tiles_ - Provide simple interactions with the user, without saving any options data.  
 * _Stateful Tiles_ - Provide the settings to the user, while saving the selection as _Shared Preferences_.  
@@ -25,7 +24,7 @@ settings activity with just a few lines of code.
   *  `Time PickerTile` - Selecting time via clock TimePicker dialog
 
 * Divider Tiles  
-  *  `DeviderTile` - Provides a visual separation between tiles
+  *  `DividerTile` - Provides a visual separation between tiles
 
 In [this example](https://github.com/Idan503/MySettingsScreen/wiki/All-Tiles-Usage-Example) we will apply all different types of tiles into a single settings activity.
 
